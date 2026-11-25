@@ -1,0 +1,18 @@
+[
+  {
+    "nama": "fatur",
+    "totalPertandingan": 2,
+    "totalMenang": 1,
+    "totalKalah": 1,
+    "totalSeri": 0,
+    "totalRondeMenang": 4
+  },
+  {
+    "nama": "udin",
+    "totalPertandingan": 1,
+    "totalMenang": 1,
+    "totalKalah": 0,
+    "totalSeri": 0,
+    "totalRondeMenang": 2
+  }
+]
