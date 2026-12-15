@@ -9,11 +9,11 @@
   },
   {
     "nama": "udin",
-    "totalPertandingan": 1,
-    "totalMenang": 1,
+    "totalPertandingan": 2,
+    "totalMenang": 2,
     "totalKalah": 0,
     "totalSeri": 0,
-    "totalRondeMenang": 2
+    "totalRondeMenang": 5
   },
   {
     "nama": "jajang",
@@ -25,6 +25,14 @@
   },
   {
     "nama": "papa",
+    "totalPertandingan": 1,
+    "totalMenang": 1,
+    "totalKalah": 0,
+    "totalSeri": 0,
+    "totalRondeMenang": 2
+  },
+  {
+    "nama": "cimut",
     "totalPertandingan": 1,
     "totalMenang": 1,
     "totalKalah": 0,

@@ -220,8 +220,8 @@ public class BattleDadu {
                 jumlahRonde = Integer.parseInt(input);
                 if (jumlahRonde <= 0) {
                     System.out.println("  [!] Jumlah ronde harus berupa angka positif. Coba lagi.");
-                } else if (jumlahRonde > 100) {
-                    System.out.println("  [!] Maksimum 100 ronde dalam satu pertandingan. Coba lagi.");
+                } else if (jumlahRonde > 7) {
+                    System.out.println("  [!] Maksimum 7 ronde dalam satu pertandingan. Coba lagi.");
                     jumlahRonde = 0;
                 }
             } catch (NumberFormatException e) {
