@@ -75,7 +75,7 @@ public class BattleDadu {
         System.out.print("  Pilihan (L/M): ");
 
         while (true) {
-            String pilihan = scanner.nextLine().trim().toUpperCase();
+            String pilihan = scanner.nextLine().trim().toUpperCase();   
             if (pilihan.equals("L")) {
                 tampilkanLeaderboard(daftarPemain);
                 System.out.println();

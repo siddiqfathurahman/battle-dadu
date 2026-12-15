@@ -14,5 +14,21 @@
     "totalKalah": 0,
     "totalSeri": 0,
     "totalRondeMenang": 2
+  },
+  {
+    "nama": "jajang",
+    "totalPertandingan": 1,
+    "totalMenang": 0,
+    "totalKalah": 0,
+    "totalSeri": 1,
+    "totalRondeMenang": 1
+  },
+  {
+    "nama": "papa",
+    "totalPertandingan": 1,
+    "totalMenang": 1,
+    "totalKalah": 0,
+    "totalSeri": 0,
+    "totalRondeMenang": 2
   }
 ]
